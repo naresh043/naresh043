@@ -184,9 +184,14 @@ I enjoy crafting clean reusable UI components, integrating RESTful APIs, impleme
 <!-- REPOS:START -->
 | Repository | Description | Language | Stars | Live | Updated |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [Inventory-OrderManagementSystem-](https://github.com/naresh043/Inventory-OrderManagementSystem-) | Role-based Inventory & Order Management System | JavaScript | — | [Demo](https://inventory-orders-management-system.netlify.app/login) | — |
-| [e-learnify](https://github.com/naresh043/e-learnify) | E-Tech — Full-Stack E-Learning Platform | JavaScript | — | [Demo](https://e-learnify-nine.vercel.app/) | — |
-| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | Personal Developer Portfolio | JavaScript | — | [Demo](https://nareshsanjeev.netlify.app/) | — |
+| [HomeBuildTracker](https://github.com/naresh043/HomeBuildTracker) | — | TypeScript | 1 | [Demo](https://sanjeevshome.netlify.app/) | 2026-12-21 |
+| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | — | JavaScript | 1 | [Demo](https://nareshsanjeev.netlify.app/) | 2026-12-21 |
+| [github-contribution-grid-snake](https://github.com/naresh043/github-contribution-grid-snake) | — | — | 0 | — | 2026-12-21 |
+| [DISPATCHOS](https://github.com/naresh043/DISPATCHOS) | — | TypeScript | 0 | — | 2026-12-19 |
+| [connect_meet](https://github.com/naresh043/connect_meet) | — | JavaScript | 0 | [Demo](https://connect-meet-iota.vercel.app/) | 2026-12-18 |
+| [make-my-marriage](https://github.com/naresh043/make-my-marriage) | — | TypeScript | 0 | [Demo](https://mmm-three-sand.vercel.app/) | 2026-11-17 |
+| [school-dashboard](https://github.com/naresh043/school-dashboard) | — | JavaScript | 0 | [Demo](https://school-dashboard-taupe-zeta.vercel.app/) | 2026-10-28 |
+| [icsbitlab](https://github.com/naresh043/icsbitlab) | — | JavaScript | 0 | — | 2026-09-19 |
 <!-- REPOS:END -->
 
 ---
