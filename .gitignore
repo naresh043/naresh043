@@ -1,0 +1,21 @@
+# Local cloud sync temporary files
+.tmp.driveupload/
+.tmp.drivedownload/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node / temporary build output
+node_modules/
+dist/
+*.log
+.env
+.env.*
