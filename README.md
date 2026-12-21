@@ -1,173 +1,177 @@
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00695c&height=210&section=header&text=Sanjeevappa%20Gari%20Naresh&fontSize=48&fontColor=00ffd5&fontAlignY=38&desc=Frontend%20%2F%20MERN%20Stack%20Developer&descSize=20&descAlignY=60"
-  alt="Sanjeevappa Gari Naresh — Frontend / MERN Stack Developer"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00695c&height=165&section=header&text=Sanjeevappa%20Gari%20Naresh&fontSize=44&fontColor=00ffd5&fontAlignY=38&desc=Frontend%20%2F%20MERN%20Stack%20Developer&descSize=19&descAlignY=62"
+  alt="Sanjeevappa Gari Naresh — Frontend and MERN Stack Developer header banner"
   width="100%"
 />
 
 <img
-  src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=24&pause=1000&color=00FFD5&center=true&vCenter=true&width=820&lines=Frontend+%2F+MERN+Stack+Developer;React+%7C+Redux+Toolkit+%7C+Node.js+%7C+MongoDB;Building+Scalable%2C+Role-Based+Web+Applications;Always+Learning+Modern+Web+Technologies"
-  alt="Typing introduction highlighting MERN stack development skills"
+  src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=21&pause=1200&color=00FFD5&center=true&vCenter=true&width=760&height=38&lines=React+%7C+TypeScript+%7C+Redux+Toolkit+%7C+RTK+Query;Node.js+%7C+Express.js+%7C+MongoDB+%7C+REST+APIs;JWT+Authentication+%26+Role-Based+Access+Control"
+  alt="Animated typing summary of primary frontend and MERN technologies"
 />
 
 <br />
 
-<img src="assets/profile.png" alt="Portrait of Sanjeevappa Gari Naresh" width="170" />
+<img src="assets/profile.png" alt="Portrait of Sanjeevappa Gari Naresh" width="128" />
 
 <br /><br />
 
 <a href="mailto:naresh732003@gmail.com">
-  <img src="https://img.shields.io/badge/Open%20To%20Work-00ffd5?style=for-the-badge&logo=statuspage&logoColor=0d1117" alt="Open To Work badge" />
+  <img src="https://img.shields.io/badge/Open%20To%20Work-00ffd5?style=for-the-badge&logo=statuspage&logoColor=0d1117" alt="Open To Work — send email" />
 </a>
 <a href="https://nareshsanjeev.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=netlify&logoColor=00ffd5" alt="Portfolio link badge" />
+  <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=netlify&logoColor=00ffd5" alt="Visit personal portfolio website" />
 </a>
 <a href="assets/resume.pdf">
-  <img src="https://img.shields.io/badge/Resume%20PDF-00695c?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume PDF badge" />
+  <img src="https://img.shields.io/badge/Resume%20PDF-00695c?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download resume PDF" />
 </a>
 <a href="https://www.linkedin.com/in/nareshsanjeev">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn badge" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=naresh043&label=PROFILE+VIEWS&color=00897b&style=for-the-badge" alt="GitHub profile view counter" />
+<a href="https://github.com/naresh043">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub profile" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=naresh043&label=VIEWS&color=00695c&style=for-the-badge" alt="GitHub profile view count" />
 
 </div>
 
 ---
 
-## 👋 About Me
+## About
 
-Hi, I'm **Sanjeevappa Gari Naresh**, a **Frontend / MERN Stack Developer** focused on building **modern, responsive, role-based, and production-ready web applications**.
+Frontend / MERN Stack Developer building responsive, component-driven web applications with **React**, **TypeScript**, **Redux Toolkit / RTK Query**, **Node.js**, **Express.js**, and **MongoDB**. Experienced in integrating RESTful APIs, implementing **JWT authentication** and **role-based access control (RBAC)**, and deploying full-stack applications across Netlify and Vercel.
 
-I enjoy crafting clean reusable UI components, integrating RESTful APIs, implementing secure JWT & bcrypt authentication, and designing scalable full-stack applications.
-
-| Area | Details |
+| Snapshot | Details |
 | :--- | :--- |
-| **Role Focus** | Frontend / MERN Stack Developer |
-| **Core Strengths** | Responsive UI, State Management, REST APIs, JWT Auth & RBAC, Production Deployment |
-| **Recent Experience** | Full Stack Developer Intern at **AlterSquare** (Remote, Jan 2025 – May 2025) |
-| **Education** | **BTech** — PVKK Institute of Technology (CGPA: 7.5) |
-| **Availability** | Open to Frontend & Full-Stack Developer Roles |
+| **Role Focus** | Frontend Developer / MERN Stack Developer |
+| **Core Capabilities** | Reusable React UI, State Management, REST APIs, JWT Auth & RBAC, Data Tables & Pagination, MongoDB Modeling |
+| **Internship** | Full Stack Developer Intern, **AlterSquare** (Remote, Jan 2025 – May 2025) |
+| **Education** | BTech, **PVKK Institute of Technology** (CGPA: 7.5) |
+| **Contact** | [naresh732003@gmail.com](mailto:naresh732003@gmail.com) · +91 9703328790 |
 
 ---
 
-## 💼 Experience & Education
+## Featured Projects
 
-### Full Stack Developer Intern — **AlterSquare** *(Remote)*
-**Jan 2025 – May 2025** · *Completed with Certification*
+### Inventory & Order Management System
+*Role-based full-stack web application for inventory tracking, order lifecycles, and stock logs*
 
-- Gained hands-on frontend development experience using **JavaScript**, **React**, and **Vue.js**.
-- Built modular UI components, handled user events, and managed application state.
-- Delivered assigned frontend tasks while practicing real-world Git-based version control workflows.
+- **Problem & Roles:** Centralizes product catalog, order creation, and stock movement logs for four roles — `Admin`, `Sales`, `Warehouse`, and `Viewer`.
+- **Frontend & State:** Built modular dashboards and data tables using **React**, **PrimeReact**, and **Tailwind CSS**, managing server state and caching through **Redux Toolkit** and **RTK Query** with pagination, search, and filtering.
+- **Backend & Security:** Implemented **JWT authentication**, role-based authorization middleware, and layered **Express.js** REST APIs (`routes`, `controllers`, `middleware`) backed by **MongoDB** for product CRUD, order processing, and stock update logs.
+- **Stack:** React · Redux Toolkit · RTK Query · PrimeReact · Tailwind CSS · Node.js · Express.js · MongoDB · JWT
 
-### Education
-- **PVKK Institute of Technology** — Bachelor of Technology (**BTech**), **CGPA: 7.5**
+<p>
+  <a href="https://inventory-orders-management-system.netlify.app/login">
+    <img src="https://img.shields.io/badge/Live_Demo-00695c?style=for-the-badge&logo=netlify&logoColor=white" alt="Open Inventory and Order Management System live demo" />
+  </a>
+  <a href="https://github.com/naresh043/Inventory-OrderManagementSystem-">
+    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Inventory and Order Management System source code" />
+  </a>
+</p>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/naresh043/Naresh_Portfolio/main/assets/skills/inventory-order.png" alt="Inventory and Order Management System interface preview" width="75%" />
+</div>
 
 ---
 
-## 🧠 Tech Stack
+### E-Tech — Full-Stack E-Learning Platform
+*Full-stack course browsing and enrollment application*
+
+- **Problem & Purpose:** Enables learners to register, sign in, browse courses, and manage enrollments in a responsive web interface.
+- **Frontend & Routing:** Implemented client-side navigation and dynamic course routes using **React Router**, state management with **Redux Toolkit**, and validated registration/login forms.
+- **Backend & Security:** Built MVC-structured **Express.js** REST APIs connected to **MongoDB** for users, courses, and enrollments, adding **bcrypt** password hashing, **JWT** authentication, and protected routes for authenticated users.
+- **Stack:** React · Redux Toolkit · React Router · Node.js · Express.js · MongoDB · JWT · bcrypt · REST APIs
+
+<p>
+  <a href="https://e-learnify-nine.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-00695c?style=for-the-badge&logo=vercel&logoColor=white" alt="Open E-Tech live demo" />
+  </a>
+  <a href="https://github.com/naresh043/e-learnify">
+    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View E-Tech source code" />
+  </a>
+</p>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/naresh043/Naresh_Portfolio/main/assets/skills/e-learning.png" alt="E-Tech E-Learning Platform interface preview" width="75%" />
+</div>
+
+---
+
+## Additional Verified Projects
+
+| Project | What It Does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **HomeBuild Tracker** | Tracks home construction budgets, expenses, stages, materials, vendors, payments, and receipts. | React 19, TypeScript, Vite, Tailwind CSS, Redux Toolkit, TanStack Query, Recharts, Node.js, Express, MongoDB, JWT | [Live](https://sanjeevshome.netlify.app/) · [Repo](https://github.com/naresh043/HomeBuildTracker) |
+| **Make My Marriage** | Wedding planning SaaS application with Admin/Manager role memberships, onboarding, and planning workflows. | Next.js 16, React 19, TypeScript, Tailwind CSS, Mongoose/MongoDB, Zod, Argon2, Vitest | [Live](https://mmm-three-sand.vercel.app) · [Repo](https://github.com/naresh043/make-my-marriage) |
+| **ConnectMeet** | Real-time meeting web app with authentication, meeting rooms, meeting history, and profile views. | React 19, Redux Toolkit, Tailwind CSS, Socket.IO, Node.js, Express, MongoDB, JWT | [Live](https://connect-meet-iota.vercel.app) · [Repo](https://github.com/naresh043/connect_meet) |
+| **React Component Library** (`@nareshsanjeev/react-component-lib`) | Reusable UI primitives including `Button`, `Dropdown`, `Accordion`, `Pagination`, `Input`, and `Checkbox`. | React, JavaScript, Vite, Bootstrap class conventions | [Repo](https://github.com/naresh043/react-component-lib) |
+
+---
+
+## Technology Stack & Skills Overview
 
 <div align="center">
 
 <img
   src="https://skillicons.dev/icons?i=react,js,ts,vue,redux,html,css,tailwind,bootstrap,nodejs,express,mongodb,git,github,postman,vscode&theme=dark"
-  alt="Tech stack icons including React, JavaScript, TypeScript, Vue, Redux, HTML, CSS, Tailwind, Bootstrap, Node.js, Express, MongoDB, Git, GitHub, Postman, and VS Code"
+  alt="Icons for React, JavaScript, TypeScript, Vue.js, Redux, HTML5, CSS3, Tailwind CSS, Bootstrap, Node.js, Express.js, MongoDB, Git, GitHub, Postman, and VS Code"
 />
 
 </div>
 
-| Category | Technologies |
+| Capability Area | Core Technologies & Practices |
 | :--- | :--- |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=fff) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=fff) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=fff) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=fff) |
-| **State & UI** | ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=fff) ![RTK Query](https://img.shields.io/badge/RTK_Query-764ABC?style=flat-square&logo=redux&logoColor=fff) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=fff) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=fff) ![PrimeReact](https://img.shields.io/badge/PrimeReact-06B6D4?style=flat-square&logo=primereact&logoColor=fff) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=fff) |
-| **Backend & Auth** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=fff) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=fff) ![REST APIs](https://img.shields.io/badge/REST_APIs-00695c?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=fff) ![bcrypt](https://img.shields.io/badge/bcrypt-4A5568?style=flat-square) |
-| **Database & Tools** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=fff) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=fff) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=fff) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=fff) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=fff) |
+| **Frontend Development** | React, JavaScript (ES6+), TypeScript, Vue.js, HTML5, CSS3, Tailwind CSS, PrimeReact, Bootstrap |
+| **State & Routing** | Redux Toolkit, RTK Query, React Router, dynamic and protected routes, form validation |
+| **Backend & Security** | Node.js, Express.js, RESTful APIs, layered routes/controllers/middleware, MVC patterns, JWT, bcrypt |
+| **Database** | MongoDB, CRUD modeling for users, products, orders, stock logs, courses, and enrollments |
+| **Developer Tooling** | Git, GitHub, Postman, VS Code, Vite, Netlify, Vercel |
 
 ---
 
-## 🚀 Featured Projects
+## Experience & Education
 
-### 📦 Inventory & Order Management System
-*Role-Based Full-Stack Web Application*
+### Full Stack Developer Intern — AlterSquare *(Remote)*
+**Jan 2025 – May 2025** · *Completed with certification*
 
-- Built scalable dashboards for **product listing, order lifecycle management, stock tracking, and logs**.
-- Implemented **JWT authentication** and **role-based access control** for `Admin`, `Sales`, `Warehouse`, and `Viewer`.
-- Added **pagination, search, and filtering** for large datasets with reusable **PrimeReact** and **Tailwind CSS** components.
-- Followed layered backend architecture (`routes`, `controllers`, `middleware`) and RESTful API standards.
+- Developed frontend UI components using **JavaScript**, **React**, and **Vue.js**.
+- Implemented event handling and component state management for assigned tasks.
+- Followed Git-based version control workflows in a remote team environment.
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit_%26_RTK_Query-764ABC?style=flat-square&logo=redux&logoColor=fff" alt="Redux Toolkit and RTK Query" />
-  <img src="https://img.shields.io/badge/PrimeReact-06B6D4?style=flat-square&logo=primereact&logoColor=fff" alt="PrimeReact" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=fff" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=fff" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=fff" alt="Express.js" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=fff" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=fff" alt="JWT" />
-</p>
+### Education
+- **PVKK Institute of Technology** — Bachelor of Technology (**BTech**), **CGPA: 7.5**
 
-<p>
-  <a href="https://inventory-orders-management-system.netlify.app/login">
-    <img src="https://img.shields.io/badge/Live_Demo-00695c?style=for-the-badge&logo=netlify&logoColor=white" alt="Inventory & Order Management System Live Demo" />
-  </a>
-  <a href="https://github.com/naresh043/Inventory-OrderManagementSystem-">
-    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Inventory & Order Management System Source Code" />
-  </a>
-</p>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/naresh043/Naresh_Portfolio/main/assets/skills/inventory-order.png" alt="Inventory and Order Management System screenshot" width="75%" />
-</div>
+### Career Timeline
+- **2024** — Built core frontend and MERN stack foundations with React, JavaScript, and REST APIs.
+- **2025 (Jan–May)** — Completed Full Stack Developer Internship at AlterSquare with certification.
+- **2025** — Delivered role-based MERN applications (*Inventory & Order Management System* and *E-Tech*).
+- **2026** — Expanded into TypeScript, Next.js, Socket.IO, and reusable UI library tooling across newer projects.
 
 ---
 
-### 🎓 E-Tech – Full-Stack E-Learning Platform
-*Course Browsing & Enrollment Platform*
+## Recent Public Repositories
 
-- Built a responsive full-stack e-learning platform using **React**, **Redux Toolkit**, and **React Router** dynamic routing.
-- Implemented secure **JWT + bcrypt** authentication, form validation, and protected routes for enrolled users.
-- Integrated RESTful backend APIs following **MVC architecture** to manage users, courses, and enrollments with **MongoDB**.
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=fff" alt="Redux Toolkit" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=fff" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=fff" alt="Express.js" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=fff" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/JWT_%26_bcrypt-000000?style=flat-square&logo=jsonwebtokens&logoColor=fff" alt="JWT and bcrypt" />
-  <img src="https://img.shields.io/badge/REST_APIs-00695c?style=flat-square" alt="REST APIs" />
-</p>
-
-<p>
-  <a href="https://e-learnify-nine.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-00695c?style=for-the-badge&logo=vercel&logoColor=white" alt="E-Tech Live Demo" />
-  </a>
-  <a href="https://github.com/naresh043/react-project">
-    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="E-Tech Source Code" />
-  </a>
-</p>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/naresh043/Naresh_Portfolio/main/assets/skills/e-learning.png" alt="E-Tech E-Learning Platform screenshot" width="75%" />
-</div>
-
----
-
-## 📂 Recent Public Repositories
-
-> Automatically synced daily via [Sync Public Repositories Showcase](.github/workflows/readme-showcase.yml).
+> Automatically synced daily from the GitHub API via [readme-showcase.yml](.github/workflows/readme-showcase.yml). Snapshot below mirrors the latest verified sync on `main` (`2026-12-21`).
 
 <!-- REPOS:START -->
 | Repository | Description | Language | Stars | Live | Updated |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [Inventory-OrderManagementSystem-](https://github.com/naresh043/Inventory-OrderManagementSystem-) | Role-based Inventory & Order Management System | JavaScript | — | [Demo](https://inventory-orders-management-system.netlify.app/login) | — |
-| [react-project](https://github.com/naresh043/react-project) | E-Tech — Full-Stack E-Learning Platform | JavaScript | — | [Demo](https://e-learnify-nine.vercel.app/) | — |
-| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | Personal Developer Portfolio | JavaScript | — | [Demo](https://nareshsanjeev.netlify.app/) | — |
+| [HomeBuildTracker](https://github.com/naresh043/HomeBuildTracker) | — | TypeScript | 1 | [Demo](https://sanjeevshome.netlify.app/) | 2026-12-21 |
+| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | — | JavaScript | 1 | [Demo](https://nareshsanjeev.netlify.app/) | 2026-12-21 |
+| [github-contribution-grid-snake](https://github.com/naresh043/github-contribution-grid-snake) | — | — | 0 | — | 2026-12-21 |
+| [DISPATCHOS](https://github.com/naresh043/DISPATCHOS) | — | TypeScript | 0 | — | 2026-12-19 |
+| [connect_meet](https://github.com/naresh043/connect_meet) | — | JavaScript | 0 | [Demo](https://connect-meet-iota.vercel.app/) | 2026-12-18 |
+| [make-my-marriage](https://github.com/naresh043/make-my-marriage) | — | TypeScript | 0 | [Demo](https://mmm-three-sand.vercel.app/) | 2026-11-17 |
+| [school-dashboard](https://github.com/naresh043/school-dashboard) | — | JavaScript | 0 | [Demo](https://school-dashboard-taupe-zeta.vercel.app/) | 2026-10-28 |
+| [icsbitlab](https://github.com/naresh043/icsbitlab) | — | JavaScript | 0 | — | 2026-09-19 |
 <!-- REPOS:END -->
 
 ---
 
-## 📊 GitHub Activity & Insights
+## GitHub Activity & Visualizations
 
 <div align="center">
 
@@ -200,16 +204,14 @@ I enjoy crafting clean reusable UI components, integrating RESTful APIs, impleme
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=naresh043&theme=tokyonight" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=naresh043&theme=default" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=naresh043&theme=tokyonight" alt="Productive coding time card for naresh043" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=naresh043&theme=tokyonight" alt="Productive coding time chart for naresh043" width="48%" />
 </picture>
 
 </div>
 
----
+### 3D Contribution Graph
 
-## 🌌 3D Contribution Graph
-
-> Auto-generated daily via [GitHub Profile 3D Contribution](.github/workflows/profile-3d.yml).
+> Regenerated daily by [profile-3d.yml](.github/workflows/profile-3d.yml).
 
 <div align="center">
 
@@ -222,114 +224,83 @@ I enjoy crafting clean reusable UI components, integrating RESTful APIs, impleme
 </div>
 
 <details>
-<summary><b>🎨 Explore All Generated 3D Contribution Themes (9 additional styles)</b></summary>
+<summary><b>View all 9 additional generated 3D contribution themes</b></summary>
 
 <br />
 
 | Theme | Preview |
 | :--- | :---: |
-| **Night Rainbow** | <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph night rainbow theme" width="520" /> |
-| **Night View** | <img src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph night view theme" width="520" /> |
-| **GitBlock** | <img src="profile-3d-contrib/profile-gitblock.svg" alt="3D contribution graph gitblock theme" width="520" /> |
-| **Green (Static)** | <img src="profile-3d-contrib/profile-green.svg" alt="3D contribution graph green static theme" width="520" /> |
-| **Season (Animated)** | <img src="profile-3d-contrib/profile-season-animate.svg" alt="3D contribution graph season animated theme" width="520" /> |
-| **Season (Static)** | <img src="profile-3d-contrib/profile-season.svg" alt="3D contribution graph season static theme" width="520" /> |
-| **South Season (Animated)** | <img src="profile-3d-contrib/profile-south-season-animate.svg" alt="3D contribution graph south season animated theme" width="520" /> |
-| **South Season (Static)** | <img src="profile-3d-contrib/profile-south-season.svg" alt="3D contribution graph south season static theme" width="520" /> |
-| **Green (Animated)** | <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph green animated theme" width="520" /> |
+| **Night Rainbow** | <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph — night rainbow theme" width="520" /> |
+| **Night View** | <img src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph — night view theme" width="520" /> |
+| **GitBlock** | <img src="profile-3d-contrib/profile-gitblock.svg" alt="3D contribution graph — gitblock theme" width="520" /> |
+| **Green (Static)** | <img src="profile-3d-contrib/profile-green.svg" alt="3D contribution graph — green static theme" width="520" /> |
+| **Season (Animated)** | <img src="profile-3d-contrib/profile-season-animate.svg" alt="3D contribution graph — season animated theme" width="520" /> |
+| **Season (Static)** | <img src="profile-3d-contrib/profile-season.svg" alt="3D contribution graph — season static theme" width="520" /> |
+| **South Season (Animated)** | <img src="profile-3d-contrib/profile-south-season-animate.svg" alt="3D contribution graph — south season animated theme" width="520" /> |
+| **South Season (Static)** | <img src="profile-3d-contrib/profile-south-season.svg" alt="3D contribution graph — south season static theme" width="520" /> |
+| **Green (Animated)** | <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph — green animated theme" width="520" /> |
 
 </details>
 
----
+### Contribution Snake
 
-## 🐍 Contribution Snake
-
-> Auto-generated daily via [Generate Contribution Snake](.github/workflows/snake.yml) onto the `output` branch of this repository.
+> Published daily to the `output` branch of `naresh043/naresh043` by [snake.yml](.github/workflows/snake.yml).
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/naresh043/naresh043/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/naresh043/naresh043/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/naresh043/naresh043/output/github-contribution-grid-snake.svg" alt="Animated snake eating GitHub contribution squares for naresh043" width="95%" />
+  <img src="https://raw.githubusercontent.com/naresh043/naresh043/output/github-contribution-grid-snake.svg" alt="Animated contribution snake for naresh043" width="95%" />
 </picture>
 
 </div>
 
 ---
 
-## ⏳ Career Timeline
+## Automation & Repository Quality
 
-- **2024** — Started learning MERN Stack Development and built React & frontend projects.
-- **2025 (Jan – May)** — Completed **Full Stack Developer Internship** at **AlterSquare** (Remote) with certification.
-- **2025** — Built role-based full-stack web applications (*Inventory & Order Management System* and *E-Tech*).
-- **2026** — Continuing to build scalable, production-ready MERN stack applications.
-
----
-
-## 💬 Developer Quote
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default" />
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random developer quote card" />
-</picture>
-
-</div>
+| File | Schedule / Trigger | Purpose |
+| :--- | :--- | :--- |
+| [profile-3d.yml](.github/workflows/profile-3d.yml) | Daily `18:00 UTC` / Manual / Workflow change on `main` | Regenerates 3D contribution SVGs in `profile-3d-contrib/` when changed |
+| [snake.yml](.github/workflows/snake.yml) | Daily `00:00 UTC` / Manual / Workflow change on `main` | Builds light and dark snake SVGs and publishes to `output` |
+| [readme-showcase.yml](.github/workflows/readme-showcase.yml) | Daily `06:00 UTC` / Manual / Script or workflow change on `main` | Updates only the `REPOS` marker block via [scripts/update-repos.mjs](scripts/update-repos.mjs) |
+| [validate.yml](.github/workflows/validate.yml) | Push (`main`, `dev`) / PR (`main`) / Weekly Mon `03:00 UTC` | Runs [scripts/validate-readme.mjs](scripts/validate-readme.mjs), `update-repos.mjs --dry-run`, `raven-actions/actionlint`, and Lychee link checks |
+| [dependabot.yml](.github/dependabot.yml) | Monthly | Opens update PRs for GitHub Actions dependencies |
 
 ---
 
-## 📄 Resume
+## Resume & Contact
 
 <div align="center">
 
 <a href="assets/resume.pdf">
-  <img src="https://img.shields.io/badge/Download_Resume_(Local_PDF)-00695c?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download local resume PDF" />
+  <img src="https://img.shields.io/badge/Download_Resume_(PDF)-00695c?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download resume PDF from repository" />
 </a>
 <a href="https://drive.google.com/file/d/1jCPKZ2ku41HZQF3XK212s01Umq1xGN3H/view?usp=sharing">
-  <img src="https://img.shields.io/badge/View_on_Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="View resume on Google Drive" />
+  <img src="https://img.shields.io/badge/View_Resume_on_Drive-0d1117?style=for-the-badge&logo=googledrive&logoColor=00ffd5" alt="View resume backup on Google Drive" />
 </a>
 
 </div>
 
----
-
-## 📬 Connect With Me
-
-| Platform | Contact |
+| Channel | Details |
 | :--- | :--- |
-| 📧 **Email** | [naresh732003@gmail.com](mailto:naresh732003@gmail.com) |
-| 📱 **Mobile** | +91 9703328790 |
-| 💼 **LinkedIn** | [linkedin.com/in/nareshsanjeev](https://www.linkedin.com/in/nareshsanjeev) |
-| 🌐 **Portfolio** | [nareshsanjeev.netlify.app](https://nareshsanjeev.netlify.app/) |
-| 💻 **GitHub** | [github.com/naresh043](https://github.com/naresh043) |
+| **Email** | [naresh732003@gmail.com](mailto:naresh732003@gmail.com) |
+| **Mobile** | +91 9703328790 |
+| **LinkedIn** | [linkedin.com/in/nareshsanjeev](https://www.linkedin.com/in/nareshsanjeev) |
+| **Portfolio** | [nareshsanjeev.netlify.app](https://nareshsanjeev.netlify.app/) |
+| **GitHub** | [github.com/naresh043](https://github.com/naresh043) |
 
 ---
 
-## ⚙️ Automation & Quality
+## License
 
-| Workflow | Schedule | Purpose |
-| :--- | :--- | :--- |
-| [profile-3d.yml](.github/workflows/profile-3d.yml) | Daily (`18:00 UTC`) | Regenerates 3D contribution graphs in `profile-3d-contrib/` |
-| [snake.yml](.github/workflows/snake.yml) | Daily (`00:00 UTC`) | Builds light & dark contribution snakes on the `output` branch |
-| [readme-showcase.yml](.github/workflows/readme-showcase.yml) | Daily (`06:00 UTC`) | Syncs public repositories table via [scripts/update-repos.mjs](scripts/update-repos.mjs) |
-| [validate.yml](.github/workflows/validate.yml) | Push / PR / Weekly | Validates local assets, `alt` text, workflows (`actionlint`), and external links |
-| [dependabot.yml](.github/dependabot.yml) | Monthly | Opens PRs to keep GitHub Actions versions up to date |
-
----
-
-## 🏁 License
-
-Licensed under the [MIT License](LICENSE) — free to use, fork, and modify.
+Licensed under the [MIT License](LICENSE).
 
 <div align="center">
 
-<p>⭐ Built with passion by <b>Sanjeevappa Gari Naresh</b></p>
-
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00695c&height=110&section=footer"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00695c&height=95&section=footer"
   alt="Decorative footer wave banner"
   width="100%"
 />
