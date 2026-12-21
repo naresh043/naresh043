@@ -35,7 +35,7 @@ jobs:
     steps:
       # Step 1: Checkout repository
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # Step 2: Generate 3D contribution graph
       - name: Generate 3D contribution SVGs
