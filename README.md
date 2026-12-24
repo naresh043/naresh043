@@ -159,8 +159,8 @@ Frontend / MERN Stack Developer building responsive, component-driven web applic
 <!-- REPOS:START -->
 | Repository | Description | Language | Stars | Live | Updated |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | — | JavaScript | 1 | [Demo](https://nareshsanjeev.netlify.app/) | 2026-12-23 |
-| [github-contribution-grid-snake](https://github.com/naresh043/github-contribution-grid-snake) | — | — | 0 | — | 2026-12-23 |
+| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | — | JavaScript | 1 | [Demo](https://nareshsanjeev.netlify.app/) | 2026-12-24 |
+| [github-contribution-grid-snake](https://github.com/naresh043/github-contribution-grid-snake) | — | — | 0 | — | 2026-12-24 |
 | [DevOrbit](https://github.com/naresh043/DevOrbit) | — | — | 0 | — | 2026-12-22 |
 | [e-learnify](https://github.com/naresh043/e-learnify) | — | JavaScript | 1 | [Demo](https://e-learnify-nine.vercel.app/) | 2026-12-22 |
 | [HomeBuildTracker](https://github.com/naresh043/HomeBuildTracker) | — | TypeScript | 1 | [Demo](https://sanjeevshome.netlify.app/) | 2026-12-21 |
