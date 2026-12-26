@@ -159,14 +159,14 @@ Frontend / MERN Stack Developer building responsive, component-driven web applic
 <!-- REPOS:START -->
 | Repository | Description | Language | Stars | Live | Updated |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [autoflow-ai](https://github.com/naresh043/autoflow-ai) | — | — | 0 | — | 2026-12-25 |
-| [github-contribution-grid-snake](https://github.com/naresh043/github-contribution-grid-snake) | — | — | 0 | — | 2026-12-25 |
-| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | — | JavaScript | 1 | [Demo](https://nareshsanjeev.netlify.app/) | 2026-12-25 |
-| [DevOrbit](https://github.com/naresh043/DevOrbit) | — | — | 0 | — | 2026-12-22 |
-| [e-learnify](https://github.com/naresh043/e-learnify) | — | JavaScript | 1 | [Demo](https://e-learnify-nine.vercel.app/) | 2026-12-22 |
-| [HomeBuildTracker](https://github.com/naresh043/HomeBuildTracker) | — | TypeScript | 1 | [Demo](https://sanjeevshome.netlify.app/) | 2026-12-21 |
-| [DISPATCHOS](https://github.com/naresh043/DISPATCHOS) | — | TypeScript | 0 | — | 2026-12-19 |
-| [connect_meet](https://github.com/naresh043/connect_meet) | — | JavaScript | 0 | [Demo](https://connect-meet-iota.vercel.app/) | 2026-12-18 |
+| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | Personal developer portfolio showcasing MERN stack projects, case studies, skills, resume, and interactive UI built with React and Vite. | JavaScript | 1 | [Demo](https://nareshsanjeev.netlify.app/) | 2026-12-26 |
+| [Inventory-OrderManagementSystem-](https://github.com/naresh043/Inventory-OrderManagementSystem-) | Role-based Inventory &amp; Order Management frontend with Admin, Sales, Warehouse, and Viewer dashboards, RTK Query caching, PrimeReact tables, pagination, and JWT auth. | JavaScript | 1 | [Demo](https://inventory-orders-management-system.netlify.app/) | 2026-12-26 |
+| [icsbitlab](https://github.com/naresh043/icsbitlab) | ICSAss — industrial/OT cybersecurity dashboard concept with global search, site/time/severity filters, asset risk visibility, and an interactive attack path map. | JavaScript | 0 | — | 2026-12-26 |
+| [wexa_ai_assessment-](https://github.com/naresh043/wexa_ai_assessment-) | SkillBridge — graph-backed career path and skill-gap navigator built on CognoDB (openCypher over Bolt) to map overlapping skills, missing skills, and courses. | JavaScript | 0 | [Demo](https://wexaassessment.netlify.app/) | 2026-12-26 |
+| [autoflow-ai](https://github.com/naresh043/autoflow-ai) | Gmail AI automation platform that summarizes inbox messages with Gemini AI, schedules interviews to Google Calendar, and extracts action items into Google Tasks. | JavaScript | 0 | — | 2026-12-26 |
+| [react-component-lib](https://github.com/naresh043/react-component-lib) | Composable React UI component library providing reusable primitives including Dropdown, Accordion, Button, Input, RadioGroup, Pagination, ProgressBar, and Checkbox. | JavaScript | 0 | — | 2026-12-26 |
+| [make-my-marriage](https://github.com/naresh043/make-my-marriage) | Wedding planning SaaS built with Next.js, React, TypeScript, MongoDB/Mongoose, Zod validation, Argon2 password hashing, and Vitest test coverage. | TypeScript | 0 | [Demo](https://mmm-three-sand.vercel.app/) | 2026-12-26 |
+| [connect_meet](https://github.com/naresh043/connect_meet) | Full-stack real-time video conferencing app with React 19, Tailwind CSS v4, Redux Toolkit, Express 5, MongoDB, Socket.IO signaling, WebRTC, and Docker Compose. | JavaScript | 0 | [Demo](https://connect-meet-iota.vercel.app/) | 2026-12-26 |
 <!-- REPOS:END -->
 
 ---
