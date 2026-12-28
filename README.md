@@ -159,7 +159,7 @@ Frontend / MERN Stack Developer building responsive, component-driven web applic
 <!-- REPOS:START -->
 | Repository | Description | Language | Stars | Live | Updated |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | Personal developer portfolio showcasing MERN stack projects, case studies, skills, resume, and interactive UI built with React and Vite. | JavaScript | 1 | [Demo](https://nareshsanjeev.netlify.app/) | 2026-12-27 |
+| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | Personal developer portfolio showcasing MERN stack projects, case studies, skills, resume, and interactive UI built with React and Vite. | JavaScript | 1 | [Demo](https://nareshsanjeev.netlify.app/) | 2026-12-28 |
 | [school-dashboard](https://github.com/naresh043/school-dashboard) | Full-stack school management dashboard with React, Recharts, TanStack Query/Table, MediaPipe vision service, TypeScript Express API, Helmet, Zod, and MongoDB. | JavaScript | 0 | [Demo](https://school-dashboard-taupe-zeta.vercel.app/) | 2026-12-26 |
 | [connect_meet](https://github.com/naresh043/connect_meet) | Full-stack real-time video conferencing app with React 19, Tailwind CSS v4, Redux Toolkit, Express 5, MongoDB, Socket.IO signaling, WebRTC, and Docker Compose. | JavaScript | 0 | [Demo](https://connect-meet-iota.vercel.app/) | 2026-12-26 |
 | [react-component-lib](https://github.com/naresh043/react-component-lib) | Composable React UI component library providing reusable primitives including Dropdown, Accordion, Button, Input, RadioGroup, Pagination, ProgressBar, and Checkbox. | JavaScript | 0 | — | 2026-12-26 |
