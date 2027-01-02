@@ -159,7 +159,7 @@ Frontend / MERN Stack Developer building responsive, component-driven web applic
 <!-- REPOS:START -->
 | Repository | Description | Language | Stars | Live | Updated |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | Personal developer portfolio showcasing MERN stack projects, case studies, skills, resume, and interactive UI built with React and Vite. | JavaScript | 1 | [Demo](https://nareshsanjeev.netlify.app/) | 2027-01-01 |
+| [Naresh_Portfolio](https://github.com/naresh043/Naresh_Portfolio) | Personal developer portfolio showcasing MERN stack projects, case studies, skills, resume, and interactive UI built with React and Vite. | JavaScript | 1 | [Demo](https://nareshsanjeev.netlify.app/) | 2027-01-02 |
 | [new-year-surprise](https://github.com/naresh043/new-year-surprise) | — | TypeScript | 0 | [Demo](https://aurelia-2027.vercel.app/) | 2026-12-31 |
 | [HomeBuildTracker](https://github.com/naresh043/HomeBuildTracker) | Full-stack home construction management app tracking budgets, expenses, stages, materials, vendors, payments, and receipts with TypeScript, React, Redux Toolkit, and MongoDB. | TypeScript | 1 | [Demo](https://sanjeevshome.netlify.app/) | 2026-12-30 |
 | [DISPATCHOS](https://github.com/naresh043/DISPATCHOS) | TypeScript pnpm monorepo featuring web and API apps, Docker Compose setup, and system architecture, database, API, and security documentation. | TypeScript | 0 | — | 2026-12-29 |
